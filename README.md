@@ -25,7 +25,7 @@ Ez a projekt a **MyHeritage** által exportált DNS-szegmens adatok feldolgozás
   * Automatikus karakterkódolás-felismerés (UTF-8-SIG, UTF-8, ISO-8859-2, CP1250 stb.).
   * Fejlécek és duplikált adatsorok automatikus tisztítása.
 
-* **`dna_ag_elemzo.py` (Ág-kereső és Triangulátor)**
+* **`triangulator.V3.py` (Ág-kereső és Triangulátor)**
   * **Ékezet- és kis/nagybetű-független keresés:** A magyar és nemzetközi ékezetes neveket automatikusan normalizálja.
   * **Horgony-rokonok (Anchor Matches) kezelése:** Ismert felmenőjű rokonok hozzárendelése konkrét családfa-ágakhoz (pl. `apai-nagyapai`).
   * **Kromoszóma átfedés elemzés:** Szegmensről szegmensre vizsgálja a kezdő és záró pozíciók átfedését a megadott célszemélynél.
