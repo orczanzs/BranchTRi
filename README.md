@@ -1,4 +1,7 @@
-<img src="banner.jpg" alt="BranchTri – DNS Ág Kereső" width="400">
+<p align="center">
+  <img src="banner.jpg" alt="BranchTri – DNS Ág Kereső" width="600">
+</p>
+
 
 [README.md](https://github.com/user-attachments/files/36238549/README.md)
 # 🧬 MyHeritage DNS Triangulációs és Ág-kereső Eszköz / DNA Triangulation & Branch Finder
